@@ -1,5 +1,7 @@
 # Mono / Stereo Toggle
-![alt text](preview.png)
+
+![Mono / Stereo Toggle button in Spotify playbar](preview.png)
+
 A [Spicetify](https://spicetify.app) extension that adds a one-click Mono / Stereo audio toggle button to the Spotify playbar.
 
 ## Features
@@ -9,6 +11,10 @@ A [Spicetify](https://spicetify.app) extension that adds a one-click Mono / Ster
 - Stays in sync when the setting is changed elsewhere in Spotify.
 - Restores the button automatically if the playbar re-renders.
 
+## Compatibility
+
+Tested on Spotify Desktop `1.3.x`. Relies on Spotify's internal `SettingsAPI.playback.monoAudio` interface and may not work on older Spotify builds.
+
 ## Installation
 
 ### Marketplace
@@ -17,7 +23,7 @@ Search for **Mono / Stereo Toggle** in the Spicetify Marketplace and click **Ins
 
 ### Manual
 
-1. Download `mono-toggle.js`.
+1. Download [`mono-toggle.js`](mono-toggle.js).
 2. Copy it into your Spicetify extensions folder:
    - **Windows:** `%appdata%\spicetify\Extensions\`
    - **Linux / macOS:** `~/.config/spicetify/Extensions/`
