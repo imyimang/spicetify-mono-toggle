@@ -1,5 +1,5 @@
 # Mono / Stereo Toggle
-
+![alt text](preview.png)
 A [Spicetify](https://spicetify.app) extension that adds a one-click Mono / Stereo audio toggle button to the Spotify playbar.
 
 ## Features
