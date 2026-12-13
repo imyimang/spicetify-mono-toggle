@@ -1,0 +1,11 @@
+{
+  "name": "Mono / Stereo Toggle",
+  "description": "Adds a one-click Mono / Stereo audio toggle button to the Spotify playbar.",
+  "preview": "preview.png",
+  "main": "mono-toggle.js",
+  "readme": "README.md",
+  "authors": [
+    { "name": "yimang", "url": "https://github.com/imyimang" }
+  ],
+  "tags": ["audio", "mono", "stereo", "playbar"]
+}
